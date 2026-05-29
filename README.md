@@ -46,4 +46,4 @@ Run the JUnit tests from Eclipse or using Maven.
 
 ## Author
 
-María Cano Rodríguez
+María Cano
